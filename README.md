@@ -1,3 +1,5 @@
+> **Archived.** These skills now live in [`workflow/`](https://github.com/gherlein/skills/tree/main/workflow) in [gherlein/skills](https://github.com/gherlein/skills).
+
 # workflow-skills
 
 Engineering process skills: principles, spec-driven development, capturing lessons and reverse-engineering codebases.
